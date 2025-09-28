@@ -1,0 +1,269 @@
+/* src/style/LecturerPortal.css */
+.lecturer-portal {
+  background: #0f172a;
+  min-height: 100vh;
+  color: #e2e8f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.portal-header {
+  background: #1e293b;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.portal-header h1 {
+  margin: 0;
+  color: white;
+  font-size: 1.8rem;
+}
+
+.lecturer-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.lecturer-info span {
+  font-size: 1rem;
+}
+
+.faculty-tag {
+  background: #0ea5e9;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Tabs */
+.dashboard-tabs {
+  display: flex;
+  gap: 2px;
+  background: #1e293b;
+  padding: 0 2rem;
+  border-bottom: 1px solid #334155;
+}
+
+.dashboard-tabs button {
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.dashboard-tabs button:hover {
+  color: #e2e8f0;
+  background: #334155;
+}
+
+.dashboard-tabs button.active {
+  color: #0ea5e9;
+  background: #334155;
+  border-bottom: 3px solid #0ea5e9;
+}
+
+/* Content */
+.dashboard-content {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Common card style */
+.dashboard-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid #334155;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-card h2 {
+  color: white;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+}
+
+/* Classes */
+.class-item {
+  background: #334155;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.class-item h3 {
+  color: #e2e8f0;
+  margin: 0 0 8px 0;
+}
+
+.class-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.class-detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.class-detail strong {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+/* Reports */
+.report-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+  width: 100%;
+  padding: 10px;
+  background: #334155;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: white;
+}
+
+.report-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.submit-report-btn {
+  background: #0ea5e9;
+  color: #0f172a;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 16px;
+}
+
+.submit-report-btn:hover {
+  background: #0284c7;
+}
+
+/* Monitoring */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: #334155;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0ea5e9;
+  margin: 8px 0;
+}
+
+.stat-label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* Ratings */
+.rating-section {
+  margin-bottom: 24px;
+}
+
+.rating-section h3 {
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.rating-options {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.rating-option {
+  flex: 1;
+  padding: 12px;
+  background: #334155;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.rating-option:hover {
+  background: #475569;
+}
+
+.rating-option.selected {
+  background: #0ea5e9;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Export button */
+.export-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.export-btn:hover {
+  background: #059669;
+}
+
+/* Footer */
+.portal-footer {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.logout-btn {
+  background: transparent;
+  color: #f87171;
+  border: 1px solid #f87171;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: rgba(248, 113, 113, 0.1);
+}

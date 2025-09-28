@@ -1,0 +1,113 @@
+/* src/style/StudentAuth.css */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  background: #1e1e2e;
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #e0e0ff;
+}
+
+.toggle-mode {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.toggle-mode button {
+  flex: 1;
+  padding: 10px;
+  background: #2d2d3f;
+  border: 1px solid #444;
+  color: #a9a9d6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.toggle-mode button.active {
+  background: #7c4dff;
+  color: white;
+  border-color: #7c4dff;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.input-row input,
+.input-row select {
+  flex: 1;
+  padding: 12px;
+  background: #2d2d3f;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: white;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #2d2d3f;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: white;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #7c4dff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.auth-btn:hover {
+  background: #6a3dd8;
+}
+/* Add to StudentAuth.css */
+.error-message {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.demo-note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #a9a9d6;
+  text-align: center;
+}
+
+.demo-note strong {
+  color: #7c4dff;
+}

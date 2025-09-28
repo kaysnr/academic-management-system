@@ -1,0 +1,74 @@
+/* src/style/ProgramLeaderAuth.css */
+.pl-auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2c1810 0%, #4a2c20 100%);
+  padding: 20px;
+}
+
+.pl-auth-card {
+  background: #1e1e2e;
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+.pl-auth-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #ffd700;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #2d2d3f;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: white;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ffd700;
+  color: #1e1e2e;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.auth-btn:hover {
+  background: #ffb800;
+}
+
+.error-message {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.demo-note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #a9a9d6;
+  text-align: center;
+}
+
+.demo-note strong {
+  color: #ffd700;
+}
