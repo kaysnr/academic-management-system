@@ -65,7 +65,7 @@ function Homescreen() {
     setView("home");
   };
 
-  // === PRINCIPAL LECTURER HANDLERS ===
+  // PRINCIPAL LECTURER HANDLERS 
   const handlePrincipalLecturerAuth = (principalLecturerData) => {
     setPrincipalLecturer(principalLecturerData);
     setView("principal-dashboard");

@@ -8,7 +8,7 @@
   margin: 0;
 }
 
-/* ===== HEADER ===== */
+/*HEADER */
 .home-header {
   background-color: #161625;
   padding: 1.2rem 2rem;
@@ -62,25 +62,22 @@
 }
 
 .role-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
-  max-width: 1000px;
-  margin: 0 auto;
+  display: flex;
+  gap: 20px; /* space between boxes */
+  flex-wrap: wrap; /* in case screen is too small */
+  justify-content: center;
+  padding: 20px;
 }
 
 .role-card {
-  background: #2d2d3f;
-  border-radius: 12px;
-  padding: 1.8rem 1.2rem;
-  text-align: center;
-  transition: all 0.3s ease;
-  cursor: pointer;
-  border: 1px solid #3a3a4d;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
+background: #2d2d3f; /* dark background */
+border-radius: 12px;
+padding: 20px;
+width: 220px; /* smaller width */
+text-align: center;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+transition: transform 0.2s ease;
+color: white;
 }
 
 .role-card:hover {
@@ -125,18 +122,13 @@
   margin: 0;
 }
 
-/* Non-clickable cards */
-.role-card:not(.student) {
-  cursor: not-allowed;
-  opacity: 0.8;
-}
 
-.role-card:not(.student):hover {
+.role-card:hover {
   transform: none;
   box-shadow: none;
 }
 
-/* ===== EVENTS SECTION ===== */
+/*EVENTS SECTION */
 .events-section {
   padding: 0 1.5rem 3rem;
   max-width: 900px;
